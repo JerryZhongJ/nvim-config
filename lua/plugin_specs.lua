@@ -76,6 +76,12 @@ local plugin_specs = {
       require("config.treesitter-textobjects")
     end,
   },
+  -- rust lsp
+  {
+    'mrcjkb/rustaceanvim',
+    version = '^5', -- Recommended
+    lazy = false, -- This plugin is already lazy
+  },
   { "machakann/vim-swap", event = "VeryLazy" },
 
   -- IDE for Lisp
